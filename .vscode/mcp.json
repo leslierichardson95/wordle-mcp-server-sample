@@ -1,0 +1,12 @@
+{
+    "servers": {
+        "wordle": {
+            "command": "dotnet",
+            "args": [
+                "run",
+                "--project",
+                "Q:\\source\\wordle-mcp-server-sample\\wordle-mcp-server-sample.csproj"
+            ]
+        }
+    }
+}
